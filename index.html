@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Sandesh Bagde - aspiring Full Stack Developer portfolio and digital resume.">
+  <title>Sandesh Bagde | Digital Resume</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar container" aria-label="Main navigation">
+      <a class="brand" href="#home">SB<span>.</span></a>
+      <div class="nav-links">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#education">Education</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <button id="themeBtn" class="theme-btn" type="button" aria-label="Switch color theme">☀️ Light</button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero container" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow">DIGITAL RESUME · WEB DEVELOPMENT</p>
+        <h1>Hi, I'm <span>Sandesh Bagde</span></h1>
+        <h2>I'm an <span id="typing" class="accent"></span><span class="cursor">|</span></h2>
+        <p class="intro">
+          BCA student and aspiring Full Stack Developer who enjoys building responsive websites
+          and practical digital solutions. Currently strengthening my frontend and programming skills.
+        </p>
+        <div class="hero-actions">
+          <a class="btn primary" href="#projects">Explore Projects</a>
+          <button class="btn secondary" id="printBtn" type="button">Download / Print Resume</button>
+        </div>
+        <div class="social-links">
+          <a href="https://www.linkedin.com/in/sandesh-bagde-82217232a/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+          <a href="https://github.com/sem143-lab" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+        </div>
+      </div>
+      <div class="portrait-wrap">
+        <div class="portrait-glow"></div>
+        <img class="portrait" src="assets/profile.jpg" alt="Sandesh Bagde profile photo">
+        <span class="orbit orbit-one"></span>
+        <span class="orbit orbit-two"></span>
+      </div>
+    </section>
+
+    <section class="section container" id="about">
+      <p class="eyebrow">GET TO KNOW ME</p>
+      <h2 class="section-title">About <span>Me</span></h2>
+      <div class="glass about-card">
+        <p>
+          I am pursuing a Bachelor of Computer Applications (BCA) and working towards a career
+          in web and software development. I like learning by building projects, experimenting
+          with user interfaces, and improving my problem-solving skills.
+        </p>
+      </div>
+    </section>
+
+    <section class="section container" id="skills">
+      <p class="eyebrow">WHAT I'M LEARNING</p>
+      <h2 class="section-title">Technical <span>Skills</span></h2>
+      <div class="skills-grid">
+        <div class="glass skill-card"><span class="skill-icon">HTML</span><h3>HTML5</h3><p>Semantic structure and forms</p></div>
+        <div class="glass skill-card"><span class="skill-icon">CSS</span><h3>CSS3</h3><p>Layouts, responsive design and transitions</p></div>
+        <div class="glass skill-card"><span class="skill-icon">JS</span><h3>JavaScript</h3><p>Core concepts and DOM interaction</p></div>
+        <div class="glass skill-card"><span class="skill-icon">Py</span><h3>Python</h3><p>Programming fundamentals</p></div>
+      </div>
+      <p class="skills-note">Skills are presented as current learning areas; proficiency levels are not rated.</p>
+    </section>
+
+    <section class="section container" id="projects">
+      <p class="eyebrow">SELECTED WORK</p>
+      <h2 class="section-title">My <span>Projects</span></h2>
+      <div class="projects-grid">
+        <a class="glass project-card project-card-link" href="https://sem143-lab.github.io/Zoper-ecommerce/" target="_blank" rel="noopener noreferrer" aria-label="Open ZOPER E-commerce project">
+          <div class="project-number">01 / WEB PROJECT</div>
+          <h3>ZOPER E-commerce</h3>
+          <p>A multi-category e-commerce website concept with a modern shopping experience.</p>
+          <div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+          <span class="project-link">Open project ↗</span>
+        </a>
+        <a class="glass project-card project-card-link" href="https://sem143-lab.github.io/Zoper-Gym-and-fitness/" target="_blank" rel="noopener noreferrer" aria-label="Open ZOPER Gym and Fitness project">
+          <div class="project-number">02 / WEB PROJECT</div>
+          <h3>ZOPER Gym &amp; Fitness</h3>
+          <p>A fitness website project presenting gym information and membership-style content.</p>
+          <div class="tags"><span>HTML</span><span>CSS</span></div>
+          <span class="project-link">Open project ↗</span>
+        </a>
+      </div>
+    </section>
+
+    <section class="section container" id="education">
+      <p class="eyebrow">ACADEMIC BACKGROUND</p>
+      <h2 class="section-title">My <span>Education</span></h2>
+      <div class="glass education-card">
+        <div class="timeline-dot"></div>
+        <div>
+          <h3>Bachelor of Computer Applications (BCA)</h3>
+          <p>Atash College of Management and Technology</p>
+          <span class="muted">2024 – Present</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container" id="contact">
+      <p class="eyebrow">LET'S CONNECT</p>
+      <h2 class="section-title">Contact <span>Me</span></h2>
+      <div class="glass contact-card">
+        <p>Interested in opportunities, collaboration, or discussing web development projects.</p>
+        <div class="contact-actions">
+          <a class="btn primary" href="https://www.linkedin.com/in/sandesh-bagde-82217232a/" target="_blank" rel="noopener noreferrer">Connect on LinkedIn</a>
+          <a class="btn secondary" href="https://github.com/sem143-lab" target="_blank" rel="noopener noreferrer">Visit GitHub</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© <span id="year"></span> Sandesh Bagde · Built with HTML, CSS &amp; JavaScript</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
